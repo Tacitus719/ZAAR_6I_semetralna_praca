@@ -1,0 +1,29 @@
+=== 1. DESKRIPTÍVNA ŠTATISTIKA A TEST NORMALITY (SHAPIRO-WILK) ===
+firearms_per_100_people                       | N=216 | Priemer=    9.67 | Medián=    5.35 | Shapiro p=2.61e-20 (Nenormálne)
+homicide_rate_clean                           | N=187 | Priemer=    7.29 | Medián=    3.11 | Shapiro p=3.67e-19 (Nenormálne)
+firearm_homicide_clean                        | N= 99 | Priemer=    4.44 | Medián=    0.37 | Shapiro p=1.24e-15 (Nenormálne)
+avg_2013_2022_firearm_share_of_homicides_pct  | N= 92 | Priemer=   31.77 | Medián=   26.76 | Shapiro p=1.51e-05 (Nenormálne)
+gdp_clean                                     | N=184 | Priemer=19793.74 | Medián= 8106.34 | Shapiro p=2.80e-18 (Nenormálne)
+gini_clean                                    | N=136 | Priemer=   36.76 | Medián=   35.75 | Shapiro p=1.90e-03 (Nenormálne)
+
+=== 2. TESTOVANIE HYPOTÉZ (hladina významnosti alpha = 0.05) ===
+
+[H1] Zbrane vs. Celková miera vrážd (N=186):
+     Spearman rho = -0.0640, p-hodnota = 3.8529e-01
+
+[H2] Zbrane vs. Podiel vrážd strelnou zbraňou v % (N=92):
+     Spearman rho = 0.2740, p-hodnota = 8.2207e-03
+
+[H3] Horný kvartil zbraní (>=14.5, N=47) vs. Dolný kvartil (<=2.5, N=48):
+     Medián vrážd (Vysoké zbrane) = 1.28 | Medián vrážd (Nízke zbrane) = 2.83
+     Mann-Whitney U = 974.5, p-hodnota = 2.5475e-01
+
+[H4] Viacnásobná regresia (N=136, R2 = 0.392, Adj. R2 = 0.378):
+     firearms_per_100_people   | Beta = +0.0949 | p-hodnota = 2.1749e-01
+     gini_clean                | Beta = +0.5502 | p-hodnota = 1.7320e-12
+     log_gdp                   | Beta = -0.2138 | p-hodnota = 7.8141e-03
+
+[H5] Iba krajiny s vysokým príjmom - High income (N=80):
+     Spearman rho = -0.0722, p-hodnota = 5.2451e-01
+
+Hotovo! Upravené grafy boli uložené do outputs/figures/.

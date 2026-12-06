@@ -1,0 +1,84 @@
+Nájdené CSV súbory (4):
+
+============================================================
+Súbor: data/raw/civilian_firearms_2017.csv | Rozmery: 230 riadkov x 10 stĺpcov
+Stĺpce: ['location', 'iso3', 'firearms_per_100_people', 'civilian_firearms', 'registered_firearms', 'unregistered_firearms', 'population_2017', 'sas_region', 'sas_subregion', 'computation_method']
+
+Počet nenulových hodnôt v kľúčových stĺpcoch:
+location                   230
+iso3                       230
+firearms_per_100_people    230
+civilian_firearms          230
+registered_firearms        136
+unregistered_firearms      136
+population_2017            230
+sas_region                 230
+sas_subregion              230
+computation_method         230
+
+============================================================
+Súbor: data/raw/country_gun_profile.csv | Rozmery: 217 riadkov x 20 stĺpcov
+Stĺpce: ['iso3', 'country', 'region', 'income_group', 'latitude', 'longitude', 'firearms_per_100_people', 'civilian_firearms', 'registered_firearms', 'latest_homicide_rate', 'latest_homicide_rate_year', 'latest_firearm_homicide_rate', 'latest_firearm_homicide_rate_year', 'avg_2013_2022_homicide_rate', 'avg_2013_2022_firearm_homicide_rate', 'avg_2013_2022_firearm_share_of_homicides_pct', 'population_2017', 'gdp_per_capita_usd_2017', 'gini_index_2017', 'urban_population_pct_2017']
+
+Počet nenulových hodnôt v kľúčových stĺpcoch:
+iso3                                            217
+country                                         217
+region                                          217
+income_group                                    217
+latitude                                        211
+longitude                                       211
+firearms_per_100_people                         216
+civilian_firearms                               216
+registered_firearms                             130
+latest_homicide_rate                            187
+latest_homicide_rate_year                       187
+latest_firearm_homicide_rate                     99
+latest_firearm_homicide_rate_year                99
+avg_2013_2022_homicide_rate                     163
+avg_2013_2022_firearm_homicide_rate              96
+avg_2013_2022_firearm_share_of_homicides_pct     92
+population_2017                                 128
+gdp_per_capita_usd_2017                         128
+gini_index_2017                                  67
+urban_population_pct_2017                       128
+
+============================================================
+Súbor: data/raw/firearm_homicides_country_year.csv | Rozmery: 3120 riadkov x 24 stĺpcov
+Stĺpce: ['iso3', 'country', 'region', 'income_group', 'year', 'homicide_rate', 'homicides', 'homicides_total_est', 'firearm_homicide_rate', 'firearm_homicides', 'firearm_share_of_homicides_pct', 'female_homicide_rate', 'male_homicide_rate', 'ipv_female_victim_rate', 'ipv_male_victim_rate', 'seized_arms_illicit_origin_pct', 'population', 'gdp_per_capita_usd', 'gini_index', 'unemployment_pct', 'urban_population_pct', 'male_15_64_share_pct', 'military_spending_pct_gdp', 'secondary_school_enrollment_pct']
+
+Počet nenulových hodnôt v kľúčových stĺpcoch:
+iso3                               3120
+country                            3120
+region                             3120
+income_group                       3120
+year                               3120
+homicide_rate                      3104
+homicides                          3104
+homicides_total_est                3104
+firearm_homicide_rate              1053
+firearm_homicides                  1053
+firearm_share_of_homicides_pct     1020
+female_homicide_rate               2211
+male_homicide_rate                 2208
+ipv_female_victim_rate              775
+ipv_male_victim_rate                748
+seized_arms_illicit_origin_pct       94
+population                         3120
+gdp_per_capita_usd                 3095
+gini_index                         1418
+unemployment_pct                   2810
+urban_population_pct               3120
+male_15_64_share_pct               3120
+military_spending_pct_gdp          2446
+secondary_school_enrollment_pct    2410
+
+============================================================
+Súbor: data/raw/homicide_long_run_western_europe.csv | Rozmery: 751 riadkov x 5 stĺpcov
+Stĺpce: ['country', 'iso3', 'year', 'century', 'homicide_rate']
+
+Počet nenulových hodnôt v kľúčových stĺpcoch:
+country          751
+iso3             720
+year             751
+century          751
+homicide_rate    751

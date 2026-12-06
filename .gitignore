@@ -1,0 +1,7 @@
+guns_venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.zip
+*.tar.gz
+EOF

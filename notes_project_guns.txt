@@ -1,0 +1,4 @@
+zdroje → zdroje dát (údajov)
+UNODC – Global Study on Homicide / UN-CTS (cez Our World in Data, licencia CC BY 4.0)
+Small Arms Survey (2018) – Estimating Global Civilian-Held Firearms Numbers
+World Bank – World Development Indicators API (licencia CC BY 4.0)
