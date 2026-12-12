@@ -18,7 +18,9 @@ Kvantitatívne overenie tvrdenia *„predaj a držba zbraní civilistom zvyšuje
 - `logs/` – surové textové výstupy (logy) zo spustenia skriptov
 - `data/processed/analysis_dataset.csv` – výsledný spojený dataset použitý pri výpočtoch
 - `outputs/figures/` – vygenerované grafy (Obr. 1 – Obr. 3)
-- `docs/ZAAD_semestralna_praca.pdf` – kompletný text semestrálnej práce
+- `docs/xloj_ZAAD_semestralna_praca_f.pdf` – kompletný text semestrálnej práce
+- `docs/ZAAD_prezentacia_obhajoba.pptx` – prezentácia k obhajobe
+- `docs/poznamky_k_obhajobe.md` – poznámky k obhajobe
 
 ## Súhrn výsledkov ($\alpha = 0{,}05$)
 
